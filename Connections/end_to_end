@@ -1,0 +1,39 @@
+1. Main Power Hub
+
+ESP32 VIN pin \rightarrow Breadboard Red (+) line
+ESP32 GND pin \rightarrow Breadboard Blue (-) line
+
+2. 4x4 Keypad Connections (From Left to Right)
+
+Keypad Pin 1 (Orange wire) \rightarrow ESP32 Pin D13
+Keypad Pin 2 (Green wire) \rightarrow ESP32 Pin D14
+Keypad Pin 3 (White/Gray wire) \rightarrow ESP32 Pin RX2
+Keypad Pin 4 (Yellow wire) \rightarrow ESP32 Pin TX2
+Keypad Pin 5 (Red wire) \rightarrow ESP32 Pin D18
+Keypad Pin 6 (Brown wire) \rightarrow ESP32 Pin D19
+Keypad Pin 7 (White wire) \rightarrow ESP32 Pin D25
+Keypad Pin 8 (Purple wire) \rightarrow ESP32 Pin D26
+
+3. I2C LCD Display
+
+LCD VCC \rightarrow Breadboard Red (+) line
+LCD GND \rightarrow Breadboard Blue (-) line
+LCD SDA \rightarrow ESP32 Pin D21
+LCD SCL \rightarrow ESP32 Pin D22
+
+4. IR Sensor
+
+IR VCC \rightarrow Breadboard Red (+) line
+IR GND \rightarrow Breadboard Blue (-) line
+IR OUT (or D0) \rightarrow ESP32 Pin D27
+
+5. Touch Sensor (TTP223)
+
+Touch VCC \rightarrow Breadboard Red (+) line
+Touch GND \rightarrow Breadboard Blue (-) line
+Touch I/O (or SIG) \rightarrow ESP32 Pin D32
+
+6. Buzzer
+
+Buzzer Positive (+) \rightarrow ESP32 Pin D33
+Buzzer Negative (-) \rightarrow Breadboard Blue (-) line
