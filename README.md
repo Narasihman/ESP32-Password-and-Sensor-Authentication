@@ -107,7 +107,7 @@ The firmware uses a sequential state machine controlled by an integer variable n
 |---|---|---|
 | State 0 | IR Sensor Monitoring | IR output becomes LOW |
 | State 1 | Touch Sensor Monitoring | Touch output becomes HIGH |
-| State 2 | Keypad Password Verification | Three digits entered |
+| State 2 | Keypad Password Verification | Four digits entered |
 | State 3 | Authentication Complete | Correct PIN entered |
 
 ### State Transition Flow
